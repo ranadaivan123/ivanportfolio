@@ -2445,3 +2445,69 @@ button {
         transform: none;
     }
 }
+/* =========================================
+   FASTOCK SAFE MODE MONITOR - PROJECT 03
+========================================= */
+.safe-mode-visual {
+    background: radial-gradient(circle at 15% 15%, rgba(239, 68, 68, 0.22), transparent 42%),
+                linear-gradient(135deg, #111827 0%, #1f2937 55%, #374151 100%);
+}
+
+.safe-mode-showcase {
+    width: min(100%, 440px);
+    margin: 24px auto 0;
+    position: relative;
+}
+
+.safe-mode-window {
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 14px;
+    background: #f8fafc;
+    box-shadow: 0 22px 45px rgba(0,0,0,.28);
+    transform: perspective(900px) rotateY(-3deg) rotateX(2deg);
+}
+
+.safe-mode-window-bar {
+    min-height: 48px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #fff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.safe-mode-brand { display: flex; align-items: center; gap: 9px; color: #111827; }
+.safe-mode-brand > svg { width: 21px; height: 21px; color: #d71920; }
+.safe-mode-brand strong { font-size: .72rem; letter-spacing: .02em; }
+.safe-mode-brand strong span { color: #d71920; }
+.safe-mode-version { padding: 4px 7px; border-radius: 5px; background: #fee2e2; color: #b91c1c; font-size: .58rem; font-weight: 800; }
+.safe-mode-dashboard { padding: 15px; display: grid; gap: 10px; }
+.safe-mode-status { display: flex; align-items: center; gap: 11px; padding: 12px; border-radius: 9px; background: #fff; border: 1px solid #e5e7eb; }
+.safe-mode-status-icon { width: 37px; height: 37px; display: grid; place-items: center; flex: 0 0 auto; border-radius: 9px; color: #d71920; background: #fee2e2; }
+.safe-mode-status-icon svg { width: 20px; }
+.safe-mode-status small, .safe-mode-status strong, .safe-mode-status span { display: block; }
+.safe-mode-status small, .safe-mode-device small { color: #64748b; font-size: .48rem; font-weight: 800; letter-spacing: .08em; }
+.safe-mode-status strong { color: #111827; font-size: .7rem; }
+.safe-mode-status span { color: #64748b; font-size: .55rem; margin-top: 2px; }
+.safe-mode-device { display: flex; align-items: center; gap: 9px; padding: 10px 12px; background: #fff; border: 1px solid #e5e7eb; border-radius: 9px; }
+.safe-mode-device-icon { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 7px; background: #f1f5f9; color: #475569; }
+.safe-mode-device-icon svg { width: 17px; }
+.safe-mode-device small, .safe-mode-device strong { display: block; }
+.safe-mode-device strong { color: #1f2937; font-size: .62rem; }
+.safe-mode-indicator { margin-left: auto; display: inline-flex; align-items: center; gap: 5px; color: #15803d; font-size: .48rem; font-weight: 800; }
+.safe-mode-indicator i, .safe-mode-caption span { width: 6px; height: 6px; display: inline-block; border-radius: 50%; background: #22c55e; }
+.safe-mode-feature { display: flex; align-items: center; gap: 8px; padding: 9px 11px; border-radius: 7px; background: #fff; color: #475569; font-size: .57rem; border: 1px solid #e5e7eb; }
+.safe-mode-feature svg { width: 15px; height: 15px; color: #d71920; }
+.safe-mode-caption { display: flex; justify-content: center; align-items: center; gap: 7px; margin-top: 13px; color: rgba(255,255,255,.65); font-size: .55rem; font-weight: 800; letter-spacing: .14em; }
+.safe-mode-caption span { background: #ef4444; }
+
+@media (max-width: 520px) {
+    .safe-mode-showcase { margin-top: 28px; }
+    .safe-mode-window { transform: none; }
+    .safe-mode-dashboard { padding: 10px; gap: 7px; }
+    .safe-mode-status, .safe-mode-device { padding: 9px; }
+    .safe-mode-brand strong { font-size: .62rem; }
+}
